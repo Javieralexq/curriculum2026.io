@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 e53a63a51bee46bd9ea3e143e9ce7eb32446da31 Usuario <usuario@ejemplo.com> 1776365052 -0500	commit (initial): Guardar avance
+e53a63a51bee46bd9ea3e143e9ce7eb32446da31 6beca4c607823f77d8e91cae9b16d8f1614ebcba Usuario <usuario@ejemplo.com> 1776365218 -0500	commit: Corregir errores de importación en app.py
+6beca4c607823f77d8e91cae9b16d8f1614ebcba 837d0ef04233f86b8464f0a73932757d81eed58b Usuario <usuario@ejemplo.com> 1776367124 -0500	commit: Actualizar app.py y agregar index.html
+837d0ef04233f86b8464f0a73932757d81eed58b b5f817e44deab643ca127490a0a6678298afb16b Usuario <usuario@ejemplo.com> 1776367754 -0500	commit: Agregar ruta /user/<name> en app.py
